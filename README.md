@@ -4,8 +4,6 @@
 
 RIVER WATCHは、河川カメラや洪水リスク情報を地図上で確認できるWebサービスです。現在は関東地方を対象としており、今後は全国への対応地域拡大を予定しています。
 
-運営者: Takumetal
-
 ## ご報告・ご要望
 
 - 不具合を見つけた場合は、[不具合報告](https://github.com/Takumetal/river-watch-support/issues/new?template=bug_report.yml)をご利用ください。
@@ -23,4 +21,3 @@ RIVER WATCHは、河川カメラや洪水リスク情報を地図上で確認で
 ## ご注意
 
 このリポジトリでは、RIVER WATCHのソースコードは公開していません。
-
