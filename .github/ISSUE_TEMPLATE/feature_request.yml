@@ -1,0 +1,63 @@
+name: 改善要望
+description: 機能改善や対応地域・カメラの追加を提案します
+title: "[要望] "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ご提案ありがとうございます。個人情報やパスワード、APIキーなどの秘密情報は記載しないでください。
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 要望の種類
+      options:
+        - 機能の改善・追加
+        - 対応地域の追加
+        - 河川カメラの追加・修正
+        - 表示内容の改善
+        - その他
+    validations:
+      required: true
+
+  - type: textarea
+    id: request
+    attributes:
+      label: 要望の内容
+      description: 希望する内容を具体的に記載してください。
+    validations:
+      required: true
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: 利用場面・解決したいこと
+      description: どのような場面で役立つか、現在困っていることを記載してください。
+    validations:
+      required: true
+
+  - type: input
+    id: reference
+    attributes:
+      label: 公式情報のURL
+      description: カメラや対応地域の追加要望の場合、国や自治体などの公式ページがあれば記載してください。
+      placeholder: https://...
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: 補足情報
+      description: その他の参考情報があれば記載してください。
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: 確認事項
+      options:
+        - label: 既存のIssueに同じ要望がないことを確認しました。
+          required: true
+        - label: 個人情報や秘密情報を記載していません。
+          required: true
+

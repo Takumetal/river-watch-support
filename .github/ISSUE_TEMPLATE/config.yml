@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: セキュリティ上の問題を報告する
+    url: https://github.com/Takumetal/river-watch-support/security/advisories/new
+    about: 機密性のあるセキュリティ報告は、公開Issueではなくこちらから送信してください。
