@@ -15,8 +15,8 @@ body:
       label: 要望の種類
       options:
         - 機能の改善・追加
-        - 対応地域の追加
-        - 河川カメラの追加・修正
+        - カメラ地点・情報源の追加
+        - 河川カメラ情報の修正
         - 表示内容の改善
         - その他
     validations:
@@ -60,4 +60,3 @@ body:
           required: true
         - label: 個人情報や秘密情報を記載していません。
           required: true
-
